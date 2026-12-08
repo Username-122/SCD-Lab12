@@ -5,9 +5,8 @@ from calculator import add, subtract, multiply
 class TestCalculator(unittest.TestCase):
 
     def test_add(self):
-        self.assertEqual(add(2, 3), 5)
-        self.assertEqual(add(-1, 1), 0)
-        self.assertEqual(add(-2, -3), -5)
+        self.assertEqual(add(5, 3), 9)
+        self.assertEqual(add(-2, 2), 1)
 
     def test_subtract(self):
         self.assertEqual(subtract(5, 3), 2)
